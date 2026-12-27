@@ -1,10 +1,10 @@
-# Facebook Viewer 1.3.1 · Windows x64
+# Facebook Viewer 1.4.0 · Windows x64
 
-[FacebookViewer-1.3.1-win-x64.zip](https://github.com/jarreplus/FacebookViewer/releases/download/v1.3.1/FacebookViewer-1.3.1-win-x64.zip) · [SHA256SUMS.txt](https://github.com/jarreplus/FacebookViewer/releases/download/v1.3.1/SHA256SUMS.txt)
+[FacebookViewer-1.4.0-win-x64.zip](https://github.com/jarreplus/FacebookViewer/releases/download/v1.4.0/FacebookViewer-1.4.0-win-x64.zip) · [SHA256SUMS.txt](https://github.com/jarreplus/FacebookViewer/releases/download/v1.4.0/SHA256SUMS.txt)
 
 ## 한국어
 
-[Windows 64비트 포터블 다운로드](https://github.com/jarreplus/FacebookViewer/releases/download/v1.3.1/FacebookViewer-1.3.1-win-x64.zip)
+[Windows 64비트 포터블 다운로드](https://github.com/jarreplus/FacebookViewer/releases/download/v1.4.0/FacebookViewer-1.4.0-win-x64.zip)
 
 NVDA와 센스리더 사용자를 위한 비공식 Facebook 뷰어입니다. 키보드로 타임라인과 알림을 읽고 댓글과 공감을 남길 수 있습니다. Microsoft Edge WebView2 런타임이 필요합니다.
 
@@ -16,7 +16,7 @@ NVDA와 센스리더 사용자를 위한 비공식 Facebook 뷰어입니다. 키
 
 ## English
 
-[Download for Windows x64](https://github.com/jarreplus/FacebookViewer/releases/download/v1.3.1/FacebookViewer-1.3.1-win-x64.zip)
+[Download for Windows x64](https://github.com/jarreplus/FacebookViewer/releases/download/v1.4.0/FacebookViewer-1.4.0-win-x64.zip)
 
 An unofficial Facebook client for keyboard and screen reader users. Read timelines and notifications, comment and react. Requires Microsoft Edge WebView2 Runtime.
 
@@ -28,7 +28,7 @@ The executable is unsigned and may trigger a Windows warning. Keep ViewerData an
 
 ## 简体中文
 
-[下载 Windows 64 位便携版](https://github.com/jarreplus/FacebookViewer/releases/download/v1.3.1/FacebookViewer-1.3.1-win-x64.zip)
+[下载 Windows 64 位便携版](https://github.com/jarreplus/FacebookViewer/releases/download/v1.4.0/FacebookViewer-1.4.0-win-x64.zip)
 
 这是一款面向键盘和屏幕阅读器用户的非官方 Facebook 客户端，支持浏览时间线、查看通知、评论和回应。需要 Microsoft Edge WebView2 运行时。
 
@@ -40,7 +40,7 @@ The executable is unsigned and may trigger a Windows warning. Keep ViewerData an
 
 ## 日本語
 
-[Windows 64 ビット版をダウンロード](https://github.com/jarreplus/FacebookViewer/releases/download/v1.3.1/FacebookViewer-1.3.1-win-x64.zip)
+[Windows 64 ビット版をダウンロード](https://github.com/jarreplus/FacebookViewer/releases/download/v1.4.0/FacebookViewer-1.4.0-win-x64.zip)
 
 キーボードとスクリーンリーダーでタイムラインやお知らせを読み、コメントやリアクションを送れる非公式の Facebook クライアントです。Microsoft Edge WebView2 ランタイムが必要です。
 
@@ -50,4 +50,4 @@ The executable is unsigned and may trigger a Windows warning. Keep ViewerData an
 
 実行ファイルは未署名のため、Windows が警告を表示する場合があります。ViewerData フォルダーや診断ログは共有しないでください。
 
-[Releases](https://github.com/jarreplus/FacebookViewer/releases/latest) · [문제 제보 / Report an issue / 报告问题 / 問題を報告](https://github.com/jarreplus/FacebookViewer/issues) · [소스 코드 / Source / 源代码 / ソースコード](https://github.com/jarreplus/FacebookViewer-Source/tree/v1.3.1)
+[Releases](https://github.com/jarreplus/FacebookViewer/releases/latest) · [문제 제보 / Report an issue / 报告问题 / 問題を報告](https://github.com/jarreplus/FacebookViewer/issues) · [소스 코드 / Source / 源代码 / ソースコード](https://github.com/jarreplus/FacebookViewer-Source/tree/v1.4.0)
