@@ -1,10 +1,14 @@
-# Facebook Viewer 1.6.0 · Windows x64
+# Facebook Viewer 1.10.1 · Windows x64
 
-[FacebookViewer-1.6.0-Setup-x64.exe](https://github.com/jarreplus/FacebookViewer/releases/download/v1.6.0/FacebookViewer-1.6.0-Setup-x64.exe)
+[FacebookViewer-1.10.1-Setup-x64.exe](https://github.com/jarreplus/FacebookViewer/releases/download/v1.10.1/FacebookViewer-1.10.1-Setup-x64.exe)
 
 ## 한국어
 
-[Windows 64비트 설치 파일 다운로드](https://github.com/jarreplus/FacebookViewer/releases/download/v1.6.0/FacebookViewer-1.6.0-Setup-x64.exe)
+[1.10.1 변경 사항](https://github.com/jarreplus/FacebookViewer/releases/tag/v1.10.1)
+
+기존 사용자는 뷰어를 닫고 기존 버전을 제거하지 않고 새 설치 파일에서 ‘업데이트’를 누르세요. T로 선택한 본문을 Google 번역에 보내고, Shift+F10으로 게시물 메뉴를 열 수 있습니다. Ctrl+F로 불러온 글을 찾고 I로 작성자 정보를 확인하세요. 친구와 그룹 메뉴가 추가됐습니다. Ctrl+Shift+N으로 읽지 않은 알림 수를 확인하세요.
+
+[Windows 64비트 설치 파일 다운로드](https://github.com/jarreplus/FacebookViewer/releases/download/v1.10.1/FacebookViewer-1.10.1-Setup-x64.exe)
 
 NVDA와 센스리더 사용자를 위한 비공식 Facebook 뷰어입니다. 키보드로 타임라인과 알림을 읽고 댓글과 공감을 남길 수 있습니다. Microsoft Edge WebView2 런타임이 필요합니다.
 
@@ -18,7 +22,11 @@ NVDA와 센스리더 사용자를 위한 비공식 Facebook 뷰어입니다. 키
 
 ## English
 
-[Download for Windows x64](https://github.com/jarreplus/FacebookViewer/releases/download/v1.6.0/FacebookViewer-1.6.0-Setup-x64.exe)
+[What’s new in 1.10.1](https://github.com/jarreplus/FacebookViewer/releases/tag/v1.10.1)
+
+Press T to send selected text to Google Translate, Shift+F10 for post actions, Ctrl+F to search loaded posts, I for profile details and Ctrl+Shift+N for the unread count. Explore Friends and Groups from the menu.
+
+[Download for Windows x64](https://github.com/jarreplus/FacebookViewer/releases/download/v1.10.1/FacebookViewer-1.10.1-Setup-x64.exe)
 
 An unofficial Facebook client for keyboard and screen reader users. Read timelines and notifications, comment and react. Requires Microsoft Edge WebView2 Runtime.
 
@@ -32,7 +40,11 @@ The executable is unsigned and may trigger a Windows warning. Keep ViewerData an
 
 ## 简体中文
 
-[下载 Windows 64 位安装程序](https://github.com/jarreplus/FacebookViewer/releases/download/v1.6.0/FacebookViewer-1.6.0-Setup-x64.exe)
+[1.10.1 更新说明](https://github.com/jarreplus/FacebookViewer/releases/tag/v1.10.1)
+
+按 T 将正文发送至 Google 翻译，Shift+F10 打开帖子菜单，Ctrl+F 查找已加载的帖子，I 查看个人信息，Ctrl+Shift+N 查询未读通知数。菜单新增好友和小组。
+
+[下载 Windows 64 位安装程序](https://github.com/jarreplus/FacebookViewer/releases/download/v1.10.1/FacebookViewer-1.10.1-Setup-x64.exe)
 
 这是一款面向键盘和屏幕阅读器用户的非官方 Facebook 客户端，支持浏览时间线、查看通知、评论和回应。需要 Microsoft Edge WebView2 运行时。
 
@@ -46,7 +58,11 @@ The executable is unsigned and may trigger a Windows warning. Keep ViewerData an
 
 ## 日本語
 
-[Windows 64 ビット版をダウンロード](https://github.com/jarreplus/FacebookViewer/releases/download/v1.6.0/FacebookViewer-1.6.0-Setup-x64.exe)
+[1.10.1 の変更点](https://github.com/jarreplus/FacebookViewer/releases/tag/v1.10.1)
+
+T で本文を Google 翻訳に送り、Shift+F10 で投稿メニューを開きます。Ctrl+F で読み込み済みの投稿を検索し、I でプロフィール、Ctrl+Shift+N で未読件数を確認できます。友達とグループのメニューを追加しました。
+
+[Windows 64 ビット版をダウンロード](https://github.com/jarreplus/FacebookViewer/releases/download/v1.10.1/FacebookViewer-1.10.1-Setup-x64.exe)
 
 キーボードとスクリーンリーダーでタイムラインやお知らせを読み、コメントやリアクションを送れる非公式の Facebook クライアントです。Microsoft Edge WebView2 ランタイムが必要です。
 
@@ -58,4 +74,4 @@ The executable is unsigned and may trigger a Windows warning. Keep ViewerData an
 
 実行ファイルは未署名のため、Windows が警告を表示する場合があります。ViewerData フォルダーや診断ログは共有しないでください。
 
-[Releases](https://github.com/jarreplus/FacebookViewer/releases/latest) · [문제 제보 / Report an issue / 报告问题 / 問題を報告](https://github.com/jarreplus/FacebookViewer/issues) · [소스 코드 / Source / 源代码 / ソースコード](https://github.com/jarreplus/FacebookViewer-Source/tree/v1.6.0)
+[Releases](https://github.com/jarreplus/FacebookViewer/releases/latest) · [문제 제보 / Report an issue / 报告问题 / 問題を報告](https://github.com/jarreplus/FacebookViewer/issues) · [소스 코드 / Source / 源代码 / ソースコード](https://github.com/jarreplus/FacebookViewer-Source/tree/v1.10.1)
